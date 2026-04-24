@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".InicioSesionActivity2"
+    android:background="@drawable/inicio_salar">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="28dp"
+            android:layout_marginTop="70dp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textAlignment="center"
+            android:text="@string/registro_de_usuario" />
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:textAlignment="center"
+            android:text="@string/ven_y_unete_a_nuestra_comunidad" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <EditText
+                android:id="@+id/editTextText6"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:textSize="15sp"
+                android:layout_marginTop="24dp"
+                android:layout_gravity="center"
+                android:padding="16dp"
+                android:background="@drawable/button"
+                android:inputType="text"
+                android:hint="@string/nombre_completo" />
+
+            <EditText
+                android:id="@+id/editTextText3"
+                android:layout_width="320dp"
+                android:layout_gravity="center"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:textSize="15sp"
+                android:layout_marginTop="24dp"
+                android:padding="16dp"
+                android:background="@drawable/button"
+                android:inputType="text"
+                android:hint="@string/correo_electronico" />
+
+            <EditText
+                android:id="@+id/editTextText4"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:layout_gravity="center"
+                android:padding="16dp"
+                android:textSize="15sp"
+                android:background="@drawable/button"
+                android:inputType="text"
+                android:layout_marginTop="24dp"
+                android:hint="@string/contrase_a" />
+
+            <EditText
+                android:id="@+id/editTextText5"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:ems="10"
+                android:textSize="15sp"
+                android:layout_gravity="center"
+                android:layout_marginTop="24dp"
+                android:padding="16dp"
+                android:background="@drawable/button"
+                android:inputType="text"
+                android:hint="@string/confirmar_contrase_a" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/button2"
+                android:layout_width="320dp"
+                android:textAlignment="center"
+                android:layout_gravity="center"
+                android:layout_marginTop="35dp"
+                android:padding="25dp"
+                android:textStyle="bold"
+                android:background="@drawable/button2"
+                android:layout_height="wrap_content"
+                android:text="Registrar" />
+
+            <TextView
+                android:id="@+id/textView4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textAlignment="center"
+                android:layout_marginTop="15dp"
+                android:text="@string/ya_tienes_una_cuenta" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
